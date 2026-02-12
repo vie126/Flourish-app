@@ -240,6 +240,25 @@ a:hover {
   text-decoration: underline;
 }
 
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(222, 107, 134, 0.35);
+  color: var(--accent);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background: rgba(222, 107, 134, 0.08);
+  text-decoration: none;
+}
+
 .footer {
   padding: 24px 20px 36px;
   display: flex;
